@@ -1,0 +1,10 @@
+
+{
+  "name": "DroidVol Pro - Modern Volume Controller",
+  "description": "A sophisticated Android-inspired volume controller featuring a transparent, floating slider panel with Material You aesthetics and smooth animations.",
+  "requestFramePermissions": [
+    "display-over-other-apps",
+    "modify-system-settings",
+    "audio-settings"
+  ]
+}
